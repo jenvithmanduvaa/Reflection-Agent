@@ -8,7 +8,7 @@ env/
 venv/
 ENV/
 
-# Jupyter Notebook
+# Jupyter notebook
 .ipynb_checkpoints
 
 # Environment variables
